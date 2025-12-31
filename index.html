@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>¿Quieres ser mi novia, Alisson?</title>
+
+<style>
+body {
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    height:100vh;
+    margin:0;
+    background:#ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+    text-align:center;
+}
+
+#gifContainerImg {
+    width:60%;
+}
+
+button {
+    padding:10px 20px;
+    font-size:16px;
+    margin:10px;
+    cursor:pointer;
+    border-radius:10px;
+    border:2px solid #FFC0CB;
+}
+
+#siBtn {
+    background:#009705;
+    color:white;
+}
+
+#noBtn {
+    background:#FF5733;
+    color:white;
+}
+
+#siBtn:hover { background:#053a03; }
+#noBtn:hover { background:#641e0d; }
+
+#messageContainer {
+    font-size:30px;
+    color:#e91e63;
+    text-shadow:2px 2px 4px #000;
+    animation:pulse .6s infinite alternate;
+}
+
+@keyframes pulse {
+    from { transform:scale(1); }
+    to { transform:scale(1.25); }
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+    <div id="gifContainer">
+        <img id="gifContainerImg"
+        src="https://i.pinimg.com/736x/60/ef/ce/60efce51d9a3e1fb96b5f625df7d306d.jpg">
+    </div>
+
+    <h1 id="question">Alisson… ¿te gustaría ser mi novia?</h1>
+    <div id="messageContainer" style="display:none;"></div>
+
+    <button id="siBtn">Sí</button>
+    <button id="noBtn">No</button>
+
+</div>
+
+<script>
+let noState = 0;
+
+const noTexts = [
+    "Alisson, ¿estás segura?",
+    "Alisson, ¿ni intentarlo juntos?",
+    "¿Y si lo hacemos despacio, Alisson?",
+    "Alisson,
